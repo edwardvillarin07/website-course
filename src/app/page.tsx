@@ -63,22 +63,23 @@ export default function Home() {
     <div className="min-h-screen bg-gradient-to-br from-black via-zinc-950 to-zinc-900 text-white">
       <div className="max-w-7xl mx-auto px-4 py-8 sm:px-6 lg:px-8">
         {/* Header with gradient */}
-        <header className="mb-20">
-          <div className="flex items-center gap-3">
-            <div className="h-8 w-1 bg-gradient-to-b from-cyan-400 to-pink-500"></div>
-            <h1 className="text-2xl font-bold tracking-wider bg-gradient-to-r from-cyan-400 to-pink-500 bg-clip-text text-transparent">
-              E-Course
-            </h1>
-          </div>
-        </header>
+        {/*<header className="mb-20">*/}
+        {/*  <div className="flex items-center gap-3">*/}
+        {/*    <div className="h-8 w-1 bg-gradient-to-b from-cyan-400 to-pink-500"></div>*/}
+        {/*    <h1 className="text-2xl font-bold tracking-wider bg-gradient-to-r from-cyan-400 to-pink-500 bg-clip-text text-transparent">*/}
+        {/*      E-Course*/}
+        {/*    </h1>*/}
+        {/*  </div>*/}
+        {/*</header>*/}
 
         {/* Hero with animated gradient */}
         <section className="mb-24 text-center py-16 relative">
           <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/10 via-pink-500/10 to-purple-500/10 blur-3xl"></div>
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-wide mb-4 relative">
-            <span className="bg-gradient-to-r from-pink-400 via-purple-400 to-cyan-400 bg-clip-text text-transparent animate-pulse">
               UNMASK TUTORIALS
-            </span>
+            {/*<span className="bg-gradient-to-r from-pink-400 via-purple-400 to-cyan-400 bg-clip-text text-transparent animate-pulse">*/}
+
+            {/*</span>*/}
           </h2>
           <p className="text-lg md:text-xl text-zinc-400 tracking-wide relative">
             TO UNLOCK YOUR POTENTIAL
